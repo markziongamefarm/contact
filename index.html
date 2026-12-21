@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Zion Gamefarm — Owner Contact</title>
+</head>
+<body style="margin: 0; padding: 20px; min-height: 100vh; display: flex; justify-content: center; align-items: center; background-color: #191824; font-family: system-ui, -apple-system, sans-serif; color: #ffffff; box-sizing: border-box;">
+
+  <div style="background-color: #242233; border: 2px solid #f59e0b; border-radius: 18px; padding: 24px 22px 28px 22px; max-width: 360px; width: 100%; text-align: center; box-shadow: 0 12px 32px rgba(0,0,0,0.5);">
+    
+    <!-- Logo Image Header (Seamless #242233 Background Match) -->
+    <div style="margin: 0 auto 14px auto; max-width: 200px;">
+      <img src="logo.png" alt="Mark Zion Gamefarm" style="width: 100%; height: auto; display: block; border-radius: 10px;" />
+    </div>
+
+    <div style="height: 1px; background-color: #36334a; margin-bottom: 18px;"></div>
+
+    <p style="font-size: 17px; color: #f8fafc; margin: 0 0 6px 0; font-weight: 700;">
+      Found this keychain?
+    </p>
+    <p style="font-size: 13px; color: #cbd5e1; margin: 0 0 20px 0; line-height: 1.5;">
+      Please contact the owner using any option below so we can arrange pickup:
+    </p>
+
+    <!-- Messenger & Facebook Buttons -->
+    <a id="msg-btn" href="#" style="display: block; background: linear-gradient(135deg, #0084ff, #00c6ff); color: #ffffff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 14px 18px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 4px 12px rgba(0, 132, 255, 0.25);">
+      Message on Messenger
+    </a>
+
+    <a id="fb-btn" href="#" style="display: block; background: linear-gradient(135deg, #ef4444, #f59e0b); color: #ffffff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 14px 18px; border-radius: 8px; margin-bottom: 18px; box-shadow: 0 4px 12px rgba(245, 158, 11, 0.25);">
+      Open Facebook Profile
+    </a>
+
+    <!-- Contact Number Box -->
+    <div style="background-color: #191824; border: 1px solid #36334a; border-radius: 12px; padding: 14px; margin-bottom: 12px;">
+      <div style="font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px;">
+        Owner Mobile Number
+      </div>
+      <div style="font-size: 18px; font-weight: 800; color: #f59e0b; letter-spacing: 0.5px;">
+        +63 954 186 3852
+      </div>
+    </div>
+
+    <!-- Call & SMS Buttons -->
+    <div style="display: flex; gap: 8px;">
+      <a href="tel:+639541863852" style="flex: 1; background-color: #10b981; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 13px; padding: 12px 10px; border-radius: 8px;">
+        Call Now
+      </a>
+      <a href="sms:+639541863852?body=Hi%2C%20I%20found%20your%20Mark%20Zion%20Gamefarm%20keychain." style="flex: 1; background-color: #2f2c42; border: 1px solid #4a4666; color: #f8fafc; text-decoration: none; font-weight: 700; font-size: 13px; padding: 12px 10px; border-radius: 8px;">
+        Send SMS
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    window.onload = function() {
+      var username = "/mhackie.sigua";
+      var msgDomain = "m" + ".me";
+      var fbDomain = "www." + "facebook.com";
+      var phoneNum = "+639541863852";
+      var smsText = encodeURIComponent("Hi, I found your Mark Zion Gamefarm keychain.");
+
+      var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+      var isAndroid = /android/i.test(userAgent);
+      var isIOS = /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream;
+
+      var msgBtn = document.getElementById("msg-btn");
+      var fbBtn = document.getElementById("fb-btn");
+      var smsBtn = document.getElementById("sms-btn");
+
+      if (isAndroid) {
+        msgBtn.href = "intent://" + msgDomain + username + "#Intent;scheme=https;package=com.facebook.orca;end";
+        fbBtn.href = "intent://" + fbDomain + username + "#Intent;scheme=https;package=com.facebook.katana;end";
+        smsBtn.href = "sms:" + phoneNum + "?body=" + smsText;
+      } else if (isIOS) {
+        msgBtn.href = "https://" + msgDomain + username;
+        fbBtn.href = "https://" + fbDomain + username;
+        // Sa iOS, ampersand (&) ang gamit imbes na question mark (?) para hindi pumasok sa contact number ang text
+        smsBtn.href = "sms:" + phoneNum + "&body=" + smsText;
+      } else {
+        msgBtn.href = "https://" + msgDomain + username;
+        fbBtn.href = "https://" + fbDomain + username;
+        smsBtn.href = "sms:" + phoneNum;
+      }
+    };
+  </script>
+    <script>
+    window.onload = function() {
+      var username = "/mhackie.sigua";
+      var msgDomain = "m" + ".me";
+      var fbDomain = "www." + "facebook.com";
+      var phoneNum = "+639541863852";
+      var smsText = encodeURIComponent("Hi, I found your Mark Zion Gamefarm keychain.");
+
+      var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+      var isAndroid = /android/i.test(userAgent);
+      // Huli pati ang iPhone/iPad na naka-Desktop Website mode sa Safari
+      var isIOS = /iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+      var msgBtn = document.getElementById("msg-btn");
+      var fbBtn = document.getElementById("fb-btn");
+      var smsBtn = document.getElementById("sms-btn");
+
+      if (isAndroid) {
+        msgBtn.href = "intent://" + msgDomain + username + "#Intent;scheme=https;package=com.facebook.orca;end";
+        fbBtn.href = "intent://" + fbDomain + username + "#Intent;scheme=https;package=com.facebook.katana;end";
+        smsBtn.href = "sms:" + phoneNum + "?body=" + smsText;
+      } else if (isIOS) {
+        msgBtn.href = "https://" + msgDomain + username;
+        fbBtn.href = "https://" + fbDomain + username;
+        // Gumagana ang &body= sa iOS basta na-detect nang tama ang iPhone
+        smsBtn.href = "sms:" + phoneNum + "&body=" + smsText;
+      } else {a
+        msgBtn.href = "https://" + msgDomain + username;
+        fbBtn.href = "https://" + fbDomain + username;
+        smsBtn.href = "sms:" + phoneNum;
+      }
+    };
+  </script>
+
+
+</body>
+</html>
